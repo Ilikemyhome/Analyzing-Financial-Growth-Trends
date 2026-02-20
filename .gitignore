@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Jupyter (if you ever open a notebook)
+.ipynb_checkpoints/
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Test cache
+.pytest_cache/
+
+# Build artifacts (not needed but safe)
+dist/
+build/
